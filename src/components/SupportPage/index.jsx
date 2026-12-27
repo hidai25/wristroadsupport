@@ -1,112 +1,70 @@
 import React from 'react';
-import styled from 'styled-components';
-import { useSpring, animated } from 'react-spring';
+import './SupportPage.css';
 
-const Container = styled.div`
-  font-family: Arial, sans-serif;
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 20px;
-  background-color: #f4f4f4;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-`;
+const Email = () => <a href="mailto:wristroad@gmail.com">wristroad@gmail.com</a>;
 
-const Title = styled.h1`
-  font-size: 2rem;
-  color: #333;
-  border-bottom: 2px solid #333;
-  padding-bottom: 10px;
-`;
+const SupportPage = () => (
+  <main className="support">
+    <header>
+      <img src="/logo192.png" alt="" width="88" height="88" />
+      <h1>WristRoad Support</h1>
+      <p>WristRoad is a 3D arcade racing game for Apple Watch. Dodge traffic, collect coins and drive as far as you can.</p>
+    </header>
 
-const Description = styled.p`
-  font-size: 1rem;
-  color: #666;
-  margin-top: 20px;
-`;
+    <section className="contact">
+      <h2>Contact</h2>
+      <p>Found a bug, or have an idea? Write to <Email /> and tell us which Apple Watch you have.</p>
+    </section>
 
-const Features = styled.div`
-  margin-top: 20px;
-`;
+    <p className="note">
+      This help is for version 1.1, the 3D game. If your game has three levels, you have the older
+      version: <a href="#older">see its help below</a>.
+    </p>
 
-const FeatureList = styled.ul`
-  list-style-type: none;
-  padding: 0;
-`;
+    <section>
+      <h2>How to play</h2>
+      <ul>
+        <li><strong>Change lanes:</strong> turn the Digital Crown, tap the left or right side of the screen, or swipe sideways.</li>
+        <li><strong>Boost:</strong> when the bar at the bottom is full, tap BOOST or swipe up. You smash through traffic while it lasts.</li>
+        <li><strong>Close calls:</strong> leave a lane just before you reach a car to score more and raise your multiplier.</li>
+        <li><strong>Power-ups:</strong> a shield saves you from one crash, a magnet pulls in coins, 2× doubles your score, and a bolt fills your boost.</li>
+      </ul>
+    </section>
 
-const FeatureItem = styled.li`
-  margin-bottom: 10px;
-`;
+    <section>
+      <h2>Questions</h2>
 
-const FAQItem = styled.div`
-  margin-top: 20px;
-`;
+      <h3>How do I get new cars?</h3>
+      <p>Earn coins by driving, then open Garage. Every car can be unlocked with coins. There is nothing to buy.</p>
 
-const FAQQuestion = styled.h3`
-  color: #444;
-`;
+      <h3>Why can't I play the Daily Run again?</h3>
+      <p>You get one try a day. A new road opens every day at midnight UTC, the same moment for everyone.</p>
 
-const FAQAnswer = styled.p`
-  font-style: italic;
-  color: #777;
-`;
+      <h3>Why don't I see a leaderboard?</h3>
+      <p>Leaderboards use Game Center. On your iPhone, open Settings, tap Game Center and turn it on. Then open Leaders in the game again. The game works without it too.</p>
 
-const Support = styled.div`
-  margin-top: 30px;
-`;
+      <h3>The game stutters. What can I do?</h3>
+      <p>Update to the latest watchOS and restart your Watch. The game also lowers its picture quality by itself when it needs to.</p>
 
-function SupportPage() {
-  const fadeIn = useSpring({
-    from: { opacity: 0 },
-    to: { opacity: 1 },
-    delay: 300,
-  });
+      <h3>How do I turn off sound or vibration?</h3>
+      <p>Open Settings in the game and switch off Music &amp; SFX or Haptics.</p>
 
-  return (
-    <animated.div style={fadeIn}>
-      <Container>
-        <Title>[Your Game's Name] - Support Page</Title>
-        <Description>"[Your Game's Name]" is an engaging car game for the Apple Watch where players navigate their vehicle to avoid obstacles and progress through three challenging levels.</Description>
-        <Features>
-          <h2>Features:</h2>
-          <FeatureList>
-            <FeatureItem>• Intuitive controls designed specifically for the Apple Watch interface.</FeatureItem>
-            <FeatureItem>• Three unique levels with increasing difficulty.</FeatureItem>
-            <FeatureItem>• Eye-catching graphics and immersive gameplay.</FeatureItem>
-          </FeatureList>
-        </Features>
-        <div>
-          <h2>How to Play:</h2>
-          <p>• Tilt your wrist to steer the car.</p>
-          <p>• Avoid all obstacles to progress to the next level.</p>
-          <p>• Reach the end of level 3 to win!</p>
-        </div>
-        <div>
-          <h2>Frequently Asked Questions (FAQ):</h2>
-          <FAQItem>
-            <FAQQuestion>How can I restart a level?</FAQQuestion>
-            <FAQAnswer>Answer: [Provide the steps here.]</FAQAnswer>
-          </FAQItem>
-          <FAQItem>
-            <FAQQuestion>The game seems slow. What can I do?</FAQQuestion>
-            <FAQAnswer>Answer: Ensure your Apple Watch is updated to the latest OS. If the problem persists, try restarting your watch.</FAQAnswer>
-          </FAQItem>
-          <FAQItem>
-            <FAQQuestion>I found a bug/glitch. How can I report it?</FAQQuestion>
-            <FAQAnswer>Answer: Please contact our support team with a description of the bug, and we'll address it as soon as possible.</FAQAnswer>
-          </FAQItem>
-        </div>
-        <Support>
-          <h2>Support & Contact:</h2>
-          <p>If you have any issues, questions, or suggestions regarding "[Your Game's Name]", please feel free to reach out to us at [Your Support Email Address]. We're here to help and always looking for feedback to improve our game.</p>
-        </Support>
-        <div>
-          <h2>Updates & Changelog:</h2>
-          <p>Keep an eye on this section for any game updates, improvements, and fixes.</p>
-        </div>
-      </Container>
-    </animated.div>
-  );
-}
+      <h3>How do I stop sharing stats?</h3>
+      <p>Open Settings in the game and turn off Share anonymous stats. The <a href="https://wristroadprivacy.hidaibarmor.com">privacy policy</a> says what is shared and how to have it deleted.</p>
+    </section>
+
+    <section id="older">
+      <h2>Older version (1.0)</h2>
+      <ul>
+        <li>Turn the Digital Crown to steer sideways, or use the screen to move sideways, up or down.</li>
+        <li>Collect coins and power-ups. Avoid puddles, road blocks and other obstacles.</li>
+        <li>If you hit an obstacle, you go back to level 1. Reach the end of level 3 to win.</li>
+        <li>If the game is slow, update to the latest watchOS and restart your Watch.</li>
+      </ul>
+    </section>
+
+    <footer><a href="https://wristroadprivacy.hidaibarmor.com">Privacy policy</a></footer>
+  </main>
+);
 
 export default SupportPage;
