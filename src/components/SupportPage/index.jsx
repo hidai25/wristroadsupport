@@ -40,8 +40,11 @@ const SupportPage = () => (
       <h3>Why can't I play the Daily Run again?</h3>
       <p>You get one try a day. A new road opens every day at midnight UTC, the same moment for everyone.</p>
 
-      <h3>Why don't I see a leaderboard?</h3>
-      <p>Leaderboards use Game Center. On your iPhone, open Settings, tap Game Center and turn it on. Then open Leaders in the game again. The game works without it too.</p>
+      <h3>How do I get on the leaderboard?</h3>
+      <p>Open Leaders in the game and tap Join. Your best scores go online under a name the game makes up. If the game asks you to sign in, open the Watch app on your iPhone, tap General, then Apple Account. The game works without it too.</p>
+
+      <h3>How do I take my scores off the leaderboard?</h3>
+      <p>Open Settings in the game and turn off Online leaderboard.</p>
 
       <h3>The game stutters. What can I do?</h3>
       <p>Update to the latest watchOS and restart your Watch. The game also lowers its picture quality by itself when it needs to.</p>
